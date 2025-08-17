@@ -1,0 +1,85 @@
+authentication-popup .popup-title {
+  text-align: left;
+  font-size: 1.5rem;
+}
+
+.biometric-choice {
+  margin-bottom: 2rem;
+}
+
+.biometric-choice p {
+  font-weight: bold;
+  color: #333;
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  color: #555;
+  cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+  margin-right: 8px;
+}
+
+.biometric-options {
+  border-top: 1px solid #eee;
+  padding-top: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.biometric-options p {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.options-group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.option-item {
+  display: flex;
+  align-items: center;
+}
+
+.option-item input[type="checkbox"] {
+  margin-right: 15px;
+}
+
+.option-item label {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  color: #555;
+}
+
+.auth-icon {
+  width: 24px;
+  height: 24px;
+  margin-right: 10px;
+}
+
+.submit-btn {
+  background-color: #004aad;
+  color: white;
+  border: none;
+  padding: 1rem 2.5rem;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 2rem;
+  box-shadow: 0 4px 15px rgba(0, 74, 173, 0.3);
+  transition: background-color 0.3s ease;
+  width: 100%;
+}

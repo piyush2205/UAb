@@ -1,0 +1,46 @@
+.header{
+    border: 1px solid red;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+    
+}
+
+/* .contact-us-button{
+
+} */
+
+.heroSection-heading{
+  position: absolute;
+  top: 40%; /* Pushes the text down 50% from the top */
+  left: 18%; /* Pushes the text right 50% from the left */
+  transform: translate(-50%, -50%); /* Centers the text both horizontally and vertically */
+  color: white; /* Or any other color that contrasts with the image */
+  /* Semi-transparent background for readability */
+  padding: 1rem;
+  text-align: left;
+    z-index: 10;
+    font-size: 50px
+}
+
+
+.heroSection-button{
+    position: absolute;
+  top: 80%; /* Pushes the text down 50% from the top */
+  left: 12%; /* Pushes the text right 50% from the left */
+  transform: translate(-50%, -50%); /* Centers the text both horizontally and vertically */
+  color: rgb(0, 0, 0); /* Or any other color that contrasts with the image */
+  /* Semi-transparent background for readability */
+  padding: 20px;
+  text-align: left;
+    z-index: 100;
+font-size:18px
+}
+
+.popup-bg{
+/* background-image:url(../images/popup-bg.jpg); */
+background-size: cover;
+
+background-position: center;
+}

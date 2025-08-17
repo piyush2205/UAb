@@ -1,0 +1,20 @@
+.swiper-image{
+    border: 1px solid rgb(0, 255, 8);
+    /* height: 100%; */
+    display: block; /* Removes any default spacing below the image */
+  width: 100vw;
+  height: auto;
+/* object-fit: contain; */
+
+}
+
+
+.swiper-my-div{
+      position: relative; /* This is crucial for positioning child elements */
+  width: 100%;
+   opacity: 0.8;
+    /* object-fit: contain; */
+      border: 1px solid rgb(47, 4, 4);
+    height: 92vh;
+    /* width: %; */
+}
